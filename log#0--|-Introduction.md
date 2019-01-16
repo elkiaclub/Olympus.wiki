@@ -7,6 +7,8 @@ Initial order paid Jan 16, 2019 16:28:23 GMT+01:00
 ##  Olympus:
 Provider: [servarica.com ](https://servarica.com/)
 
+Hostname: olympus.elkia.club
+
 ### Storage Offer 1[[*]](https://lowendbox.com/blog/storage-vps-exclusive-offer-2gtb-for-10month/) :
 * 1 GB RAM
 * 1 CPU core (can be used 100%)
