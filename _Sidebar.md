@@ -1,0 +1,1 @@
+![disk](http://olympus.elkia.club:19999/api/v1/badge.svg?chart=disk_space._&alarm=disk_space_usage&refresh=auto)
